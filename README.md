@@ -4,11 +4,11 @@ English | [简体中文](README.zh-CN.md)
 
 > **Teach yourself anything.** Tell Claude Code what you want to learn — get back a structured roadmap with real resources, self-test checkpoints, and **one HTML file you can send to a friend**.
 
-![screenshots](docs/screenshot-desktop.png)
+![screenshots](https://cdn.jsdelivr.net/gh/zhouliang5266/teach-yourself-anything@main/docs/screenshot-desktop.png)
 
 *Phone view — same file, no app, no account:*
 
-![phone](docs/screenshot-phone.png)
+![phone](https://cdn.jsdelivr.net/gh/zhouliang5266/teach-yourself-anything@main/docs/screenshot-phone.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Made for Claude Code](https://img.shields.io/badge/made%20for-Claude%20Code-blueviolet)](https://claude.com/claude-code)

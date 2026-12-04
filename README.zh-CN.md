@@ -4,11 +4,11 @@
 
 English | [简体中文](README.zh-CN.md)
 
-![screenshots](docs/screenshot-desktop.png)
+![screenshots](https://cdn.jsdelivr.net/gh/zhouliang5266/teach-yourself-anything@main/docs/screenshot-desktop.png)
 
 *手机视图——同一个文件，无需 App、无需账号：*
 
-![phone](docs/screenshot-phone.png)
+![phone](https://cdn.jsdelivr.net/gh/zhouliang5266/teach-yourself-anything@main/docs/screenshot-phone.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Made for Claude Code](https://img.shields.io/badge/made%20for-Claude%20Code-blueviolet)](https://claude.com/claude-code)
