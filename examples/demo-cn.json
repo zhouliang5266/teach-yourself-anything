@@ -1,0 +1,230 @@
+{
+ "lang": "zh",
+ "generated_at": "2026-12-04",
+ "roadmaps": [
+  {
+   "topic": "强电二次回路识图",
+   "goal": "能独立识读端子排图与回路图",
+   "steps": [
+    {
+     "title": "电工基础与符号入门",
+     "concepts": "电压电流电阻基本概念\n常用电气图形符号与文字符号（GB/T 4728）\n一次与二次的概念区分",
+     "checkpoint": "过关标准：能看懂一张简单电气图中的元件符号并说出其名称",
+     "kind_hint": "video",
+     "resources": [
+      {
+       "kind": "video",
+       "title": "电工基础全集：新手必学电工课程（B站 · 374.2万播放）",
+       "url": "https://www.bilibili.com/video/BV1ZcTQeUEgi",
+       "reason": "374万播放的系统课，0基础打底首选"
+      },
+      {
+       "kind": "video",
+       "title": "2027最新低压电工零基础入门知识精讲（B站 · 1.3万播放）",
+       "url": "https://www.bilibili.com/video/BV1wP1EzpEiv",
+       "reason": "短平快的新手精讲，配教材同步看"
+      }
+     ],
+     "resources_alt": [
+      {
+       "kind": "article",
+       "title": "电工基础知识大全（知乎专栏汇总）",
+       "url": "https://zhuanlan.zhihu.com/p/311304961",
+       "reason": "文字版速查，配视频食用"
+      },
+      {
+       "kind": "video",
+       "title": "B站搜索：电路基础知识 讲解",
+       "url": "https://search.bilibili.com/all?keyword=电路基础知识&order=click",
+       "reason": "换个讲法再听一遍，巩固概念"
+      }
+     ],
+     "quiz": [
+      {
+       "q": "电压、电流、电阻三者的关系用什么公式描述？",
+       "a": "欧姆定律：U = I × R"
+      },
+      {
+       "q": "一次设备与二次设备的本质区别是什么？",
+       "a": "一次设备直接参与电能输送与变换；二次设备负责监测、控制、保护一次系统"
+      },
+      {
+       "q": "GB/T 4728 是什么标准？",
+       "a": "电气简图用图形符号的国家标准，识图的基础符号字典"
+      }
+     ]
+    },
+    {
+     "title": "二次回路基本元件",
+     "concepts": "继电器线圈与触点\n端子排与编号规则\n控制电缆与芯线编号\n熔断器与空气开关",
+     "checkpoint": "过关标准：能识别二次图中继电器、端子、电缆的表示方法并解释编号含义",
+     "kind_hint": "doc",
+     "resources": [
+      {
+       "kind": "video",
+       "title": "电气二次接线图之端子排图介绍（B站 · 9.8万播放）",
+       "url": "https://www.bilibili.com/video/BV1tf4y117V9",
+       "reason": "9.8万播放，专讲端子排图，正对本阶段"
+      },
+      {
+       "kind": "video",
+       "title": "端子排是什么？一次实操讲清端子排如何接线（B站 · 2.8万播放）",
+       "url": "https://www.bilibili.com/video/BV1Gx7a64EUX",
+       "reason": "实操视角讲端子排接线，理论与实物对上"
+      }
+     ]
+    },
+    {
+     "title": "端子排图识读",
+     "concepts": "端子排的排列规律与分区\n回路编号（DL/T 5136 四位数字规则）\n屏内/屏间连接的表示",
+     "checkpoint": "过关标准：给一张端子排图，能说出每个端子对应哪条回路、去往哪个设备",
+     "kind_hint": "article",
+     "resources": [
+      {
+       "kind": "video",
+       "title": "二次回路图识图要求及要领介绍（B站 · 4.2万播放）",
+       "url": "https://www.bilibili.com/video/BV1E54y1S7jB",
+       "reason": "4.2万播放，讲识图方法与要领"
+      },
+      {
+       "kind": "doc",
+       "title": "DL/T 5136 二次接线标准（能源局行业标准库检索）",
+       "url": "https://openstd.samr.gov.cn/bzgk/gb/",
+       "reason": "回路编号规则的出处标准（检索 DL/T 5136 获取文本）"
+      }
+     ]
+    },
+    {
+     "title": "回路图（展开图）识读与综合实操",
+     "concepts": "控制回路/信号回路/保护回路的分区识读\n动合与动断触点的动作逻辑\n对照端子排图交叉核对",
+     "checkpoint": "过关标准：能按操作流程走通一条完整的控制回路（合闸/跳闸），指出每一步电流路径",
+     "kind_hint": "repo",
+     "resources": [
+      {
+       "kind": "video",
+       "title": "如何看懂电气二次回路原理图（手把手教看图）（B站 · 12.8万播放）",
+       "url": "https://www.bilibili.com/video/BV1pM41137KQ",
+       "reason": "12.8万播放，图纸与看图方法结合，正对本阶段"
+      },
+      {
+       "kind": "video",
+       "title": "变电站二次图——交流回路讲解（B站 · 10.3万播放）",
+       "url": "https://www.bilibili.com/video/BV1Na411r7B5",
+       "reason": "10.3万播放，交流回路专项精讲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Git 与 GitHub 从零到协作",
+   "goal": "能自如地用 Git 管理自己的项目，并与他人协作",
+   "steps": [
+    {
+     "title": "版本控制基本概念",
+     "concepts": "工作区/暂存区/历史\n提交是快照不是差异\n为什么要小步提交",
+     "checkpoint": "过关标准：不看资料说出 git status 和 git log 各显示什么",
+     "kind_hint": "doc",
+     "resources": [
+      {
+       "kind": "doc",
+       "title": "Pro Git 官方免费书（第 1-2 章）",
+       "url": "https://git-scm.com/book/zh/v2",
+       "reason": "权威教材，中文官方翻译"
+      }
+     ]
+    },
+    {
+     "title": "日常命令练到肌肉记忆",
+     "concepts": "clone/add/commit/push/pull 日常循环\n分支：廉价可丢弃\nmerge 与 rebase 的区别",
+     "checkpoint": "过关标准：不看资料完成建分支→两次提交→合并→删分支的完整流程",
+     "kind_hint": "repo",
+     "resources": [
+      {
+       "kind": "article",
+       "title": "Learn Git Branching（交互式可视化闯关，中文）",
+       "url": "https://learngitbranching.js.org/?locale=zh_CN",
+       "reason": "可视化演练分支合并，最快建立直觉"
+      }
+     ]
+    },
+    {
+     "title": "GitHub 协作与 Pull Request",
+     "concepts": "fork 与 clone 与 branch 的区别\nPR 生命周期：评审-评论-合并\nREADME 是仓库的门面",
+     "checkpoint": "过关标准：向一个公开仓库提过 PR 并走完评审流程",
+     "kind_hint": "doc",
+     "resources": [
+      {
+       "kind": "doc",
+       "title": "GitHub Hello World 官方入门指南",
+       "url": "https://docs.github.com/zh/get-started/quickstart/hello-world",
+       "reason": "官方 10 分钟走通 PR 全流程"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Python 数据分析入门",
+   "goal": "能独立完成一份从数据清洗到图表的报告",
+   "resources": [
+    {
+     "kind": "repo",
+     "title": "pandas 官方 GitHub 仓库（发版与 issue 学实践）",
+     "url": "https://github.com/pandas-dev/pandas",
+     "reason": "综合参考：不看教程时来这里查权威用法"
+    },
+    {
+     "kind": "book",
+     "title": "《利用 Python 进行数据分析》（Python for Data Analysis）",
+     "url": "https://book.douban.com/subject/35409237/",
+     "reason": "作者即 pandas 作者，全书对应本路线"
+    }
+   ],
+   "steps": [
+    {
+     "title": "Python 环境与 Jupyter",
+     "concepts": "Anaconda/venv 环境管理\nJupyter Notebook 的使用习惯\npandas/numpy/matplotlib 安装",
+     "checkpoint": "过关标准：能在 Notebook 里读取一个 csv 并打印前 5 行",
+     "kind_hint": "video",
+     "resources": [
+      {
+       "kind": "video",
+       "title": "B站搜索：Python 数据分析 pandas 入门",
+       "url": "https://search.bilibili.com/all?keyword=pandas 入门&order=click",
+       "reason": "边看边敲，比纯读书快"
+      }
+     ]
+    },
+    {
+     "title": "pandas 数据清洗",
+     "concepts": "DataFrame 的选择与过滤\n缺失值处理\n类型转换与日期解析",
+     "checkpoint": "过关标准：拿到一份脏数据（缺值/重复/乱码），能清洗成可用状态",
+     "kind_hint": "doc",
+     "resources": [
+      {
+       "kind": "doc",
+       "title": "pandas 官方文档（10 分钟入门 + 用户指南）",
+       "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+       "reason": "官方文档是最好的长期参考"
+      }
+     ]
+    },
+    {
+     "title": "可视化与报告输出",
+     "concepts": "matplotlib 基础图表\n图表讲述结论而非堆数据\n导出为图文报告",
+     "checkpoint": "过关标准：产出一份含 3 张图+文字结论的分析报告",
+     "kind_hint": "article",
+     "resources": [
+      {
+       "kind": "doc",
+       "title": "matplotlib 官方图例库（照抄改）",
+       "url": "https://matplotlib.org/stable/gallery/index.html",
+       "reason": "想要什么图直接找样例改参数，最快"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

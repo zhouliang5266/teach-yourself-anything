@@ -1,0 +1,74 @@
+{
+  "topic": "Git & GitHub from zero",
+  "goal": "push my own projects confidently and collaborate without fear",
+  "lang": "en",
+  "generated_at": "2026-12-04",
+  "steps": [
+    {
+      "title": "Version control basics",
+      "concepts": [
+        "working directory vs staging area vs history",
+        "a commit is a snapshot, not a diff",
+        "why nearly-diff-free history beats one giant commit"
+      ],
+      "checkpoint": "You can explain what `git status` and `git log --oneline` show, without looking them up",
+      "kind_hint": "video",
+      "resources": [
+        {
+          "kind": "video",
+          "title": "Git & GitHub for Beginners - Crash Course (freeCodeCamp)",
+          "url": "https://www.youtube.com/watch?v=RGOj5yH7EVk",
+          "reason": "one-hour hands-on course that follows the exact concepts above"
+        },
+        {
+          "kind": "doc",
+          "title": "Pro Git, chapter 1-2 (official book, free)",
+          "url": "https://git-scm.com/book/en/v2",
+          "reason": "the canonical book; chapters 1-2 cover everything in this step"
+        }
+      ]
+    },
+    {
+      "title": "Daily commands until they're muscle memory",
+      "concepts": [
+        "clone, add, commit, push, pull — the daily loop",
+        "branch: cheap, fast, throwaway",
+        "merge vs rebase: what history looks like after each"
+      ],
+      "checkpoint": "You can create a branch, commit twice, merge back, and delete the branch — from memory",
+      "kind_hint": "repo",
+      "resources": [
+        {
+          "kind": "repo",
+          "title": "Oh Shit, Git!?! — undoing the most common mistakes",
+          "url": "https://ohshitgit.com/",
+          "reason": "the mistakes you WILL make, with 3-line fixes"
+        },
+        {
+          "kind": "article",
+          "title": "Learn Git Branching (interactive visual playground)",
+          "url": "https://learngitbranching.js.org/",
+          "reason": "visualizes branches/merges — fastest way to make it click"
+        }
+      ]
+    },
+    {
+      "title": "GitHub: pull requests and collaboration",
+      "concepts": [
+        "fork vs clone vs branch",
+        "the PR lifecycle: review, comments, merge",
+        "README as the front door of a repo"
+      ],
+      "checkpoint": "You have opened a PR to a public repo and had it merged (or written one that deserves to be)",
+      "kind_hint": "doc",
+      "resources": [
+        {
+          "kind": "doc",
+          "title": "GitHub Hello World official guide",
+          "url": "https://docs.github.com/en/get-started/quickstart/hello-world",
+          "reason": "10-minute official walkthrough of the PR flow"
+        }
+      ]
+    }
+  ]
+}
