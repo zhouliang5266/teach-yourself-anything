@@ -1,5 +1,7 @@
 # teach-yourself-anything
 
+English | [简体中文](README.zh-CN.md)
+
 > **Teach yourself anything.** Tell Claude Code what you want to learn — get back a structured roadmap with real resources, self-test checkpoints, and **one HTML file you can send to a friend**.
 
 ![screenshots](docs/screenshot-desktop.png)
