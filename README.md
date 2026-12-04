@@ -30,7 +30,7 @@ Every "AI learning" tool locks your roadmap behind an account. roadmap.sh is gre
 ## Install
 
 ```bash
-git clone https://github.com/zhouliang5256/teach-yourself-anything ~/.claude/skills/teach-yourself-anything
+git clone https://github.com/zhouliang5266/teach-yourself-anything ~/.claude/skills/teach-yourself-anything
 ```
 
 That's it. In Claude Code, just say:
